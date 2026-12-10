@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Generated data (recreate with make_splits in the Task 4 notebook) and extra checkpoints
+task4_10dof_cvae/data/
+task4_10dof_cvae/checkpoints/*_last.pt
+task4_10dof_cvae/checkpoints/*_short_*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
